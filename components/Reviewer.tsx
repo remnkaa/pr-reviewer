@@ -182,7 +182,7 @@ export function Reviewer() {
             </p>
           </div>
           <a
-            href="https://github.com/shimxzu/pr-reviewer"
+            href="https://github.com/remnkaa/pr-reviewer"
             target="_blank"
             rel="noreferrer noopener"
             className="text-xs text-zinc-500 hover:text-zinc-200 inline-flex items-center gap-1"
